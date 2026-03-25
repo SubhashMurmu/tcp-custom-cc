@@ -1,0 +1,15 @@
+# Build artifacts
+*.o
+*.ko
+*.mod
+*.mod.c
+*.cmd
+.tmp_versions/
+modules.order
+Module.symvers
+.cache.mk
+
+# Logs
+logs/results/*.json
+logs/results/*.txt
+!logs/results/.gitkeep
